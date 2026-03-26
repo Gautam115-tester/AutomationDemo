@@ -1,0 +1,108 @@
+2025-08-25 17:38:00.075 [main] INFO    com.logger.FlipkartTest - Chrome browser has been launch
+2025-08-25 17:38:06.249 [main] INFO    com.logger.FlipkartTest - Browser has been navigate to flipkart site.
+2025-08-25 17:38:08.174 [main] INFO    com.logger.FlipkartTest - User search an product called as mobile.
+2025-08-25 17:38:08.372 [main] INFO    com.logger.FlipkartTest - user has selected an mobile as a product.
+2025-08-25 17:38:13.049 [main] INFO    com.logger.FlipkartTest - selected product has been added to the cart.
+2025-08-25 17:38:19.343 [main] INFO    com.logger.FlipkartTest - selected product has been buying by the user.
+2025-08-25 17:38:27.087 [main] INFO    com.logger.FlipkartTest - User navigate to back page (Flipkart home).
+2025-08-25 17:38:29.146 [main] INFO    com.logger.FlipkartTest - User navigate to back page (Local page).
+2025-08-25 17:38:31.381 [main] INFO    com.logger.FlipkartTest - browser has been close completely.
+2025-08-26 17:43:04.294 [main] INFO    com.logger.FlipkartTest - Chrome browser has been launch
+2025-09-22 18:53:47.342 [main] DEBUG   org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-09-22 18:53:47.352 [main] DEBUG   org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-09-22 18:53:47.612 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Loading type system org.apache.poi.schemas.ooxml.system.ooxml
+2025-09-22 18:53:47.615 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Loading type system org.apache.xmlbeans.metadata.system.sXMLCONFIG
+2025-09-22 18:53:47.617 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Loading type system org.apache.xmlbeans.metadata.system.sXMLLANG
+2025-09-22 18:53:47.618 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Loading type system org.apache.xmlbeans.metadata.system.sXMLSCHEMA
+2025-09-22 18:53:47.618 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Loading type system org.apache.xmlbeans.metadata.system.sXMLTOOLS
+2025-09-22 18:53:47.619 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLTOOLS
+2025-09-22 18:53:47.638 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLTOOLS
+2025-09-22 18:53:47.640 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLSCHEMA
+2025-09-22 18:53:47.648 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLSCHEMA
+2025-09-22 18:53:47.648 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLLANG
+2025-09-22 18:53:47.650 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLLANG
+2025-09-22 18:53:47.651 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLCONFIG
+2025-09-22 18:53:47.653 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLCONFIG
+2025-09-22 18:53:47.655 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Reading unresolved handles for type system org.apache.poi.schemas.ooxml.system.ooxml
+2025-09-22 18:53:47.801 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Finished loading type system org.apache.poi.schemas.ooxml.system.ooxml
+2025-09-22 18:53:47.802 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle stylesheet5d8bdoctype
+2025-09-22 18:53:47.931 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctstylesheet4257type
+2025-09-22 18:53:47.939 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctnumfmtsb58btype
+2025-09-22 18:53:47.944 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctnumfmt3870type
+2025-09-22 18:53:47.945 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle stnumfmtid76fbtype
+2025-09-22 18:53:47.954 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle stxstringf179type
+2025-09-22 18:53:47.959 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctfonts6623type
+2025-09-22 18:53:47.964 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctfont14d8type
+2025-09-22 18:53:47.971 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctfills2c6ftype
+2025-09-22 18:53:47.975 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctfill550ctype
+2025-09-22 18:53:47.979 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctborders0d66type
+2025-09-22 18:53:47.984 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctborderf935type
+2025-09-22 18:53:47.991 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctcellxfs1322type
+2025-09-22 18:53:47.995 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctxf97f7type
+2025-09-22 18:53:47.999 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctcellstylexfsa81ftype
+2025-09-22 18:53:48.005 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle sstf81fdoctype
+2025-09-22 18:53:48.014 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctsst44f3type
+2025-09-22 18:53:48.022 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctrsta472type
+2025-09-22 18:53:48.040 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle workbookec17doctype
+2025-09-22 18:53:48.050 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctworkbook83c3type
+2025-09-22 18:53:48.059 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctsheets49fdtype
+2025-09-22 18:53:48.063 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctsheet4dbetype
+2025-09-22 18:53:48.067 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle strelationshipid1e94type
+2025-09-22 18:53:48.071 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle worksheetf539doctype
+2025-09-22 18:53:48.091 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctworksheet530dtype
+2025-09-22 18:53:48.107 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctcols627ctype
+2025-09-22 18:53:48.117 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctcola95ftype
+2025-09-22 18:53:48.148 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctsheetdata8408type
+2025-09-22 18:53:48.152 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctrowdd39type
+2025-09-22 18:53:48.159 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctcell842btype
+2025-09-22 18:53:48.167 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle stcellrefe4e0type
+2025-09-22 18:53:48.179 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle stcelltypebf95type
+2025-09-30 14:16:05.579 [main] DEBUG   org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-09-30 14:16:05.589 [main] DEBUG   org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-09-30 14:16:05.816 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Loading type system org.apache.poi.schemas.ooxml.system.ooxml
+2025-09-30 14:16:05.819 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Loading type system org.apache.xmlbeans.metadata.system.sXMLCONFIG
+2025-09-30 14:16:05.821 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Loading type system org.apache.xmlbeans.metadata.system.sXMLLANG
+2025-09-30 14:16:05.821 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Loading type system org.apache.xmlbeans.metadata.system.sXMLSCHEMA
+2025-09-30 14:16:05.822 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Loading type system org.apache.xmlbeans.metadata.system.sXMLTOOLS
+2025-09-30 14:16:05.822 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLTOOLS
+2025-09-30 14:16:05.838 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLTOOLS
+2025-09-30 14:16:05.839 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLSCHEMA
+2025-09-30 14:16:05.848 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLSCHEMA
+2025-09-30 14:16:05.849 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLLANG
+2025-09-30 14:16:05.851 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLLANG
+2025-09-30 14:16:05.852 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLCONFIG
+2025-09-30 14:16:05.854 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLCONFIG
+2025-09-30 14:16:05.855 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Reading unresolved handles for type system org.apache.poi.schemas.ooxml.system.ooxml
+2025-09-30 14:16:05.950 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Finished loading type system org.apache.poi.schemas.ooxml.system.ooxml
+2025-09-30 14:16:05.953 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle stylesheet5d8bdoctype
+2025-09-30 14:16:06.025 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctstylesheet4257type
+2025-09-30 14:16:06.035 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctnumfmtsb58btype
+2025-09-30 14:16:06.041 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctnumfmt3870type
+2025-09-30 14:16:06.044 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle stnumfmtid76fbtype
+2025-09-30 14:16:06.054 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle stxstringf179type
+2025-09-30 14:16:06.058 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctfonts6623type
+2025-09-30 14:16:06.061 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctfont14d8type
+2025-09-30 14:16:06.073 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctfills2c6ftype
+2025-09-30 14:16:06.092 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctfill550ctype
+2025-09-30 14:16:06.101 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctborders0d66type
+2025-09-30 14:16:06.108 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctborderf935type
+2025-09-30 14:16:06.117 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctcellxfs1322type
+2025-09-30 14:16:06.122 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctxf97f7type
+2025-09-30 14:16:06.126 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctcellstylexfsa81ftype
+2025-09-30 14:16:06.160 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle sstf81fdoctype
+2025-09-30 14:16:06.184 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctsst44f3type
+2025-09-30 14:16:06.204 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctrsta472type
+2025-09-30 14:16:06.224 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle workbookec17doctype
+2025-09-30 14:16:06.232 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctworkbook83c3type
+2025-09-30 14:16:06.240 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctsheets49fdtype
+2025-09-30 14:16:06.243 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctsheet4dbetype
+2025-09-30 14:16:06.246 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle strelationshipid1e94type
+2025-09-30 14:16:06.249 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle worksheetf539doctype
+2025-09-30 14:16:06.260 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctworksheet530dtype
+2025-09-30 14:16:06.272 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctcols627ctype
+2025-09-30 14:16:06.277 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctcola95ftype
+2025-09-30 14:16:06.295 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctsheetdata8408type
+2025-09-30 14:16:06.301 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctrowdd39type
+2025-09-30 14:16:06.307 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle ctcell842btype
+2025-09-30 14:16:06.315 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle stcellrefe4e0type
+2025-09-30 14:16:06.326 [main] TRACE   org.apache.xmlbeans.impl.common.XBeanDebug - Resolving type for handle stcelltypebf95type

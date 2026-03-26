@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="ChromeBrowser(failed)">
+    <parameter name="browser" value="Chrome"/>
+    <classes>
+      <class name="com.TestNG.Flipkart">
+        <methods>
+          <include name="launchBrowser"/>
+          <include name="closeBrowser"/>
+          <include name="search" invocation-numbers="1"/>
+          <include name="navigateToflipkartSite"/>
+        </methods>
+      </class> <!-- com.TestNG.Flipkart -->
+    </classes>
+  </test> <!-- ChromeBrowser(failed) -->
+  <test thread-count="5" name="FireFoxBrowser(failed)">
+    <parameter name="browser" value="Firefox"/>
+    <classes>
+      <class name="com.TestNG.Flipkart">
+        <methods>
+          <include name="launchBrowser"/>
+          <include name="closeBrowser"/>
+          <include name="search" invocation-numbers="1"/>
+          <include name="navigateToflipkartSite"/>
+        </methods>
+      </class> <!-- com.TestNG.Flipkart -->
+    </classes>
+  </test> <!-- FireFoxBrowser(failed) -->
+</suite> <!-- Failed suite [Suite] -->
